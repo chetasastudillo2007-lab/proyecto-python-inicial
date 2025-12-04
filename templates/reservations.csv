@@ -1,0 +1,19 @@
+# --- 1. Funciones de ayuda para CSV ---
+
+def initialize_csv():
+    """Inicializa el archivo CSV si no existe, con sus encabezados."""
+    if not os.path.exists(RESERVATIONS_FILE):
+        with open(RESERVATIONS_FILE, mode='w', newline='') as file:
+            writer = csv.writer(file)
+            # Encabezados de las columnas
+            writer.writerow(['Fecha', 'Hora', 'Cancha', 'Nombre', 'Email'])
+
+def save_reservation(data):
+    """Guarda una nueva reserva en el archivo CSV."""
+    # Aseguramos que el archivo esté inicializado
+    initialize_csv() # It's called here, but its definition is above.
+    
+    # Abrimos el archivo en modo 'a' (append) para añadir la nueva fila
+    with open(RESERVATIONS_FILE, mode='a', newline='') as file:
+        writer = csv.writer(file)
+        writer.writerow(data)

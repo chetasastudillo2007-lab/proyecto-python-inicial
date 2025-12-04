@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}Reservar Cancha{% endblock %}
+
+{% block content %}
+<section id="reservar-form" class="reservas-section container-page">
+    <h2>📅 Completa los Datos para Reservar</h2>
+    
+    {% if error %}
+    <div class="flash-message error-msg">
+        {{ error }}
+    </div>
+    {% endif %}
+
+    <form class="reserva-form form-page" method="POST" action="{{ url_for('reservar') }}">
+        <div class="form-group">
+            <label for="nombre">Tu Nombre</label>
+            <input type="text" id="nombre" name="nombre" required>
+        </div>
+        <div class="form-group">
+            <label for="email">Tu Email</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+            <label for="fecha">Fecha</label>
+            <input type="date" id="fecha" name="fecha" required>
+        </div>
+        <div class="form-group">
+            <label for="hora">Hora de Inicio</label>
+            <input type="time" id="hora" name="hora" min="08:00" max="23:00" required>
+        </div>
+        <div class="form-group">
+            <label for="cancha">Tipo de Cancha</label>
+            <select id="cancha" name="cancha" required>
+                <option value="">Selecciona...</option>
+                <option value="5v5">Fútbol 5 (Rápida)</option>
+                <option value="7v7">Fútbol 7 (Profesional)</option>
+            </select>
+        </div>
+        <button type="submit" class="cta-button submit-button full-width-btn">Confirmar Reserva</button>
+    </form>
+    <p class="reserva-note"><i class="fas fa-info-circle"></i> Al reservar, tus datos se guardarán temporalmente para la gestión de la cancha.</p>
+</section>
+{% endblock %}

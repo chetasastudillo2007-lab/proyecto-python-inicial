@@ -1,0 +1,59 @@
+/* Pega TODO el código CSS anterior aquí. */
+
+/* --- Estilos Adicionales para Páginas de Flask (reservar.html) --- */
+
+.container-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: var(--spacing-large) var(--spacing-medium);
+}
+
+.form-page {
+    /* Mismo estilo de la tarjeta de reserva, pero más grande para la página */
+    max-width: 500px;
+    margin: 0 auto;
+    padding: var(--spacing-medium) var(--spacing-large);
+    background-color: var(--color-white);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    border-radius: var(--border-radius-large);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-small);
+}
+
+.full-width-btn {
+    width: 100%;
+    margin-top: var(--spacing-small);
+}
+
+.flash-message {
+    text-align: center;
+    padding: 1rem;
+    margin: 1rem auto;
+    max-width: 80%;
+    border-radius: var(--border-radius-small);
+    font-weight: 700;
+}
+
+.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+/* Ajuste para testimonios en página dedicada */
+.testimonials-section .testimonial-card {
+    border-left: 5px solid var(--color-accent-orange);
+}
+
+/* Ajuste para el grid de testimonios en página completa */
+.testimonials-section .testimonial-grid {
+    grid-template-columns: 1fr;
+    max-width: 600px;
+}
+@media (min-width: 768px) {
+    .testimonials-section .testimonial-grid {
+        grid-template-columns: 1fr 1fr;
+        max-width: 900px;
+    }
+}

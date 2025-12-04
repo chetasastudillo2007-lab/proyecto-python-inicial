@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block title %}Canchas & Tarifas{% endblock %}
+
+{% block content %}
+<section id="canchas" class="canchas-section container-page">
+    <h2>Nuestras Opciones de Juego</h2>
+    <div class="card-grid">
+        <div class="cancha-card">
+            <i class="fas fa-users icon-large"></i>
+            <h3>Fútbol 5 (5v5)</h3>
+            <p>Perfecta para partidos rápidos y adrenalina pura. Ideal para 10 personas.</p>
+            <div class="tarifa-tag">
+                <span>$35 / Hora</span>
+                <small>Horario Pico: $45</small>
+            </div>
+            <a href="{{ url_for('reservar') }}" class="card-cta">Reservar 5v5</a>
+        </div>
+        <div class="cancha-card">
+            <i class="fas fa-futbol icon-large"></i>
+            <h3>Fútbol 7 (7v7)</h3>
+            <p>Tamaño profesional. Más espacio para jugadas elaboradas y estrategia de equipo.</p>
+            <div class="tarifa-tag">
+                <span>$50 / Hora</span>
+                <small>Horario Pico: $65</small>
+            </div>
+            <a href="{{ url_for('reservar') }}" class="card-cta">Reservar 7v7</a>
+        </div>
+        <div class="cancha-card feature-card">
+            <i class="fas fa-lightbulb icon-large"></i>
+            <h3>Iluminación LED</h3>
+            <p>Juega al más alto nivel sin importar la hora. Sistema LED de alta potencia y bajo deslumbramiento.</p>
+            <a href="#contacto" class="card-cta secondary">Consultar Eventos</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

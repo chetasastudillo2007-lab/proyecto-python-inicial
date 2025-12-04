@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section id="hero" class="hero-section">
+    <div class="hero-content">
+        <h1>Tu Cancha Sintética. Tu Partido. ¡Ahora!</h1>
+        <p class="subheadline">Césped de última generación, iluminación LED y servicio top. Reserva en segundos y juega.</p>
+        <a href="{{ url_for('reservar') }}" class="cta-button">Reservar Ahora <i class="fas fa-calendar-check"></i></a>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="about-us container-page">
+    <h2>La Experiencia GOLAZO</h2>
+    <p class="about-text">Somos más que canchas, somos una comunidad. Ofrecemos el mejor césped sintético para garantizar una experiencia de juego superior. ¡Ven y vive la pasión del fútbol!</p>
+    <a href="{{ url_for('servicios') }}" class="cta-button secondary-cta">Ver Canchas</a>
+</section>
+
+<div class="divider"></div>
+
+<section id="contacto" class="contacto-section">
+    <h2>¿Dudas? Contáctanos</h2>
+    <div class="contacto-info-short">
+        <p><i class="fas fa-phone"></i> +593 99 123 4567</p>
+        <p><i class="fas fa-map-marker-alt"></i> Av. Principal 123</p>
+    </div>
+</section>
+{% endblock %}
